@@ -1,0 +1,58 @@
+ARRAY DIVISIBILITY REPORT
+----------------------------------------------------------------------
+INPUT SUMMARY
+----------------------------------------------------------------------
+Numbers read                           13
+Divisible by 5 overflow                 0
+Divisible by 7 overflow                 0
+Other overflow                          0
+
+ARRAY REPORT WITH STATISTICS
+----------------------------------------------------------------------
+Numbers divisible by 5
+Stored count                            6
+
+Values
+Index               Value
+1                      10
+2                      35
+3                      40
+4                      50
+5                       0
+6                     -15
+
+Statistics
+Sum                                   120
+Average                             20.00
+Median                              22.50
+----------------------------------------------------------------------
+Numbers divisible by 7
+Stored count                            6
+
+Values
+Index               Value
+1                      14
+2                      21
+3                      35
+4                      49
+5                       0
+6                     -28
+
+Statistics
+Sum                                    91
+Average                             15.17
+Median                              17.50
+----------------------------------------------------------------------
+Numbers not divisible by 5 or 7
+Stored count                            3
+
+Values
+Index               Value
+1                      22
+2                      13
+3                       6
+
+Statistics
+Sum                                    41
+Average                             13.67
+Median                              13.00
